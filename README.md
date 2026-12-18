@@ -24,4 +24,4 @@ Software Engineer focused on building clean, reliable, and practical systems.
 
 ## Connect
 - Portfolio / Website: [Add link]
-- Email: [Add email]
+- Email: [dabashdina253@gmail.com]
